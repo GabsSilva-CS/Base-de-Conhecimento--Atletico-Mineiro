@@ -1,0 +1,87 @@
+<!DOCTYPE html> 
+<html lang="pt-br"> 
+<head>
+    
+    <meta charset="UTF-8"> <!-- Define o conjunto de caracteres como UTF-8 para suportar acentos e caracteres especiais -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Garante que a página seja responsiva em diferentes dispositivos -->
+    <title>Atlético Mineiro - Base de Conhecimento</title> <!-- Título da página que aparece na aba do navegador -->
+    <link rel="stylesheet" href="style.css"> <!-- Link para uma folha de estilos externa (CSS) -->
+    </head>
+<body>
+        <!-- Tela de abertura com efeito -->
+    <div id="intro">
+        <img src="estadio.jpeg" id="intro-img" alt="Abertura">
+    </div>
+
+    
+
+    <header>
+
+        <img src="cam.jpg" alt="Atlético Mineiro" id="logo">
+
+        <!-- Cabeçalho da página, geralmente contém o título principal e a navegação -->
+        <h1>Base de Conhecimento do Atlético Mineiro</h1> <!-- Título principal da página -->
+    </header>
+
+    <!-- Seção de Pesquisa: permite ao usuário buscar informações -->
+    <section id="pesquisa">
+        <h2>Pesquise por Títulos ou Datas</h2> <!-- Subtítulo da seção -->
+        <input type="text" id="campoPesquisa" placeholder="Digite o título ou ano para pesquisa..."> <!-- Campo de texto para o usuário digitar a busca -->
+        <button onclick="pesquisar()">Buscar</button> <!-- Botão que chama a função JavaScript 'pesquisar()' ao ser clicado -->
+        <div id="resultadoPesquisa"></div> <!-- Div onde o resultado da pesquisa será exibido -->
+    </section>
+
+    <!-- Seção de Campeonatos: lista os principais títulos -->
+    <section id="campeonatos">
+        <h2>A Historia do Clube Atlético Mineiro</h2> <!-- Subtítulo da seção -->
+
+        <p><strong>Principais tiulos que estão documentados neste site.</strong></p>
+
+        <p><strong>Brasileiro de 2021  Copa do Brasil 2014   Libertadores da América 2013  Campeonato Brasileiro 1937. </strong></p>
+          <!-- Carrossel de imagens -->
+    <div class="carrossel">
+        <div class="carrossel-imagens">
+            <img src="arena.webp" alt="Imagem 1">
+            <img src="titulo.jpg" alt="Imagem 2">
+            <img src="Uma.jpg" alt="Imagem 3">
+            <img src="titulos.jpg" alt="Imagem 4">       
+    </div>
+        <p>O Atlético-MG foi fundado em 25 de março de 1908, em Belo Horizonte, por um grupo de estudantes. O clube é conhecido como o "Galo" e é o maior campeão estadual de Minas Gerais. Seus principais títulos nacionais incluem o Brasileirão de 1971 e 2021 e a Copa do Brasil de 2014 e 2021. No cenário continental, o clube conquistou a Copa Libertadores de 2013, a Recopa Sul-Americana de 2014 e duas Copas Conmebol em 1992 e 1997. 
+<p><strong>Fundação e primeiros anos</strong></p>
+<p></p>Fundação: O clube foi fundado em 25 de março de 1908 por um grupo de 22 estudantes no Parque Municipal de Belo Horizonte.</p>
+<p>Primeiros anos: As cores originais do clube eram preto e branco, e o primeiro nome foi Athlético Mineiro Football Club, adotando o nome definitivo em 1913.</p>
+<p>Primeiro título: Ganhou a primeira edição do Campeonato Mineiro (à época, chamado de Campeonato da Cidade). </p>
+<p><strong>Ídolos e momentos marcantes</strong></p>
+<p></p>Reinaldo: É o maior artilheiro da história do clube, com 255 gols.</p>
+<p>Anos 1970: A equipe conquistou o Campeonato Brasileiro de 1971 sob a liderança de jogadores como Reinaldo e Dadá Maravilha.</p>
+<p>Anos 1980: Teve craques como Éder e Toninho Cerezo, com boas atuações no Brasileirão, apesar de não conquistar o título nacional.</p>
+<p>Libertadores 2013: Conquistou a Taça Libertadores da América, com a equipe comandada pelo técnico Cuca e com jogadores como Ronaldinho Gaúcho e Victor.</p>
+<p>Brasileirão 2021: Conquistou a Copa do Brasil e o Campeonato Brasileiro em 2021. </p>
+<p><strong>Símbolo</strong></p>
+<p></p>O Galo: A alcunha "Galo" surgiu no final da década de 1930 e se tornou o mascote oficial.</p>
+<p>Origem do mascote: O mascote foi desenhado pelo chargista Fernando Pieruccetti, "Mangabeira", em 1945, inspirado na bravura e no domínio do time, características de um "galo de briga".</p>
+<p>Evolução do mascote: O mascote evoluiu ao longo do tempo, com versões como o "Galo Doido" (2005), um super-herói com a nova roupagem. </p>
+<p><strong>Rivalidade</strong></p>
+<p>O Atlético-MG tem uma das mais acirradas rivalidades do futebol brasileiro com o seu principal rival, o Cruzeiro. Essa rivalidade é conhecida como o "Clássico Mineiro" e é marcada por jogos emocionantes e disputas históricas entre as duas equipes.</p>
+<p>Além do Cruzeiro, o Atlético-MG também tem rivalidades com outros clubes mineiros, como América Mineiro e Villa Nova, mas o clássico contra o Cruzeiro é o mais destacado e significativo na história do clube.</p>
+
+
+        <!-- O conteúdo dos títulos será carregado aqui dinamicamente via JavaScript -->
+    </section>
+    <script defer src="script.js"></script> <!-- Link para um arquivo JavaScript externo. O 'defer' faz com que ele seja executado após o HTML ser analisado -->
+    <footer>
+         <nav>
+            <!-- Menu de navegação com links para outras partes da página -->
+            <ul>
+                <li><a href="#campeonatos">Historia</a></li> <!-- Link de âncora para a seção de campeonatos -->
+                <li><a href="#pesquisa">Pesquisa</a></li> <!-- Link de âncora para a seção de pesquisa -->
+            </ul>
+        </nav>
+        <!-- Rodapé da página, com informações de copyright -->
+        <p>&copy; 2025 Base de Conhecimento - GabsSilva-CS</p> <!-- O símbolo &copy; gera o © de copyright -->
+        <P>
+            <a href="https://github.com/GabsSilva-CS">GitHub</a>
+        </P>
+    </footer>
+</body>
+</html>

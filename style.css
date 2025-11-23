@@ -1,0 +1,290 @@
+/* ======== ESTILO GERAL ======== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+}
+
+/* ======== CABEÇALHO ======== */
+#logo {
+    width: 50px;
+    height: auto;
+    margin-right: 20px;
+    width: 50px; /* Largura do logo */
+    height: auto; /* Altura automática */
+    margin-right: 20px; /* Espaçamento à direita */
+}
+
+
+
+header {
+    background: #000; 
+    color: #fff;
+    padding: 30px 0;
+    text-align: center;
+    border-bottom: 6px solid #b5a16a; 
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    background: #000;
+    color: #fff;
+    padding: 20px;
+    border-bottom: 6px solid #b5a16a;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.2rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* ======== SEÇÕES ======== */
+section {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+    max-width: 900px; /* Largura máxima */
+    margin: 40px auto; /* Centraliza na página */
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    border-radius: 10px; /* Cantos arredondados */
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+section h2 {
+    color: #000;
+    margin-bottom: 20px;
+    border-left: 6px solid #b5a16a;
+    padding-left: 10px;
+}
+
+/* ======== PESQUISA ======== */
+#pesquisa input {
+    width: 70%;
+    width: 70%; /* Largura do campo de texto */
+    padding: 10px;
+    font-size: 1rem;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    outline: none; /* Remove a borda de foco padrão */
+    transition: 0.3s;
+}
+
+#pesquisa input:focus {
+    border-color: #b5a16a;
+}
+
+#pesquisa button {
+    padding: 10px 20px;
+    font-size: 1rem;
+    margin-left: 10px;
+    background: #000;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    justify-content: right;
+    transition: background-color 0.3s;
+}
+
+#pesquisa button:hover {
+    background: #b5a16a;
+}
+
+/* ======== RESULTADO ======== */
+#resultadoPesquisa {
+    margin-top: 15px;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+/* ======== RODAPÉ ======== */
+footer {
+    background: #000;
+    color: #fff;
+    padding: 50px 0;
+    margin-top: 120px;
+    padding: 50px 20px;
+    margin-top: 120px; /* Espaço acima do rodapé */
+    text-align: center;
+    border-top: 6px solid #b5a16a;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+footer ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+footer ul li a:hover {
+    color: rgb(181, 161, 106);
+}
+
+footer p {
+    margin: 10px 0 0;
+    font-size: 0.9rem;
+}
+
+/* ======== RESPONSIVIDADE ======== */
+@media (max-width: 600px) {
+    #pesquisa input {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    #pesquisa button {
+        width: 100%;
+        margin-left: 0;
+    }
+}
+/* Tela de introdução cobrindo tudo */
+/* ======== TELA DE INTRODUÇÃO ======== */
+#intro {
+    position: fixed;
+    position: fixed; /* Cobre a tela inteira */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    overflow: hidden;
+    align-items: center; /* Centraliza a imagem */
+    z-index: 9999; /* Fica acima de todo o conteúdo */
+    overflow: hidden; /* Esconde qualquer conteúdo que transborde */
+}
+
+/* Imagem com animação de desfoque → foco → fade-out */
+#intro-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    animation: introAnimation 5s ease forwards;
+}
+
+/* Keyframes do efeito */
+/* Animação da introdução: desfoque -> foco -> fade-out */
+@keyframes introAnimation {
+    0% {
+        filter: blur(20px);
+        opacity: 1;
+    }
+    40% {
+        filter: blur(0px);
+        opacity: 1;
+    }
+    100% {
+        filter: blur(0px);
+        opacity: 0;
+        transform: scale(1.1); /* leve zoom para desaparecer suavemente */
+    }
+}
+
+/* ======== CARROSSEL ======== */
+.carrossel {
+    position: relative;
+    width: 100%;
+    max-width: 900px; /* Limite de largura para o carrossel */
+    margin: 0 auto;
+    overflow: hidden; /* Esconde as imagens fora do contêiner */
+    border-radius: 10px; /* Cantos arredondados */
+}
+
+.carrossel-imagens {
+    display: flex;
+    transition: transform 0.5s ease; /* Transição suave ao mudar as imagens */
+}
+
+.carrossel-imagens img {
+    width: 100%;
+    height: auto;
+    object-fit: cover; /* Garante que a imagem ocupe todo o espaço */
+    border-radius: 10px; /* Adiciona borda arredondada nas imagens */
+}
+
+.carrossel .prev,
+.carrossel .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 16px;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.3s ease;
+    user-select: none;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.carrossel .prev {
+    left: 10px;
+    border-radius: 3px 0 0 3px;
+}
+
+.carrossel .next {
+    right: 10px;
+    border-radius: 0 3px 3px 0;
+}
+
+.carrossel .prev:hover,
+.carrossel .next:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+/* Estilo para o link do GitHub no rodapé */
+
+/* Estilo para o link do GitHub no rodapé (movido para a seção do rodapé para organização) */
+.github-link {
+    color: rgb(181, 161, 106); /* Cor azul do link */
+    color: #b5a16a;
+    font-size: 1rem;
+    text-decoration: none; /* Remove o sublinhado */
+    margin-top: 10px;
+    display: inline-block;
+    font-weight: bold;
+    transition: color 0.3s ease;
+    transition: color 0.3s;
+}
+
+/* ======== RESPONSIVIDADE ======== */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column; /* Empilha o logo e o título */
+        text-align: center;
+    }
+
+    #logo {
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+
+    #pesquisa input {
+        width: 100%;
+        margin-bottom: 10px;
+        box-sizing: border-box; /* Garante que padding não aumente a largura */
+    }
+
+    #pesquisa button {
+        width: 100%;
+        margin-left: 0;
+    }
+}

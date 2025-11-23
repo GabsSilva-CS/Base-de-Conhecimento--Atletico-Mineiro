@@ -1,0 +1,34 @@
+[
+    {
+        "id": "campeonato2021",
+        "titulo": "Campeonato Brasileiro 2021",
+        "ano": "2021",
+        "detalhes": "O Galo fez uma campanha de altíssimo nível, demonstrando solidez defensiva e grande poder ofensivo: Pontuação: O Atlético terminou o torneio com 84 pontos (13 pontos à frente do vice-campeão Flamengo), frutos de 26 vitórias, 6 empates e apenas 6 derrotas. Defesa: Foi a Melhor Defesa do campeonato, sofrendo apenas 34 gols. O goleiro Everson foi peça fundamental, sendo um dos jogadores com mais partidas e defendendo o gol em todos os jogos como titular. Ataque: O time marcou 67 gols, ficando com o segundo melhor ataque (atrás do Flamengo, com 69). Grito de Campeão: O título foi confirmado com uma vitória épica de virada por 3 a 2 sobre o Bahia, em Salvador, no dia 2 de dezembro de 2021, a duas rodadas do fim. Os Destaques O sucesso da equipe se deveu a um elenco estrelado e ao trabalho de sua comissão técnica: Técnico Cuca: Em sua segunda passagem pelo clube, Cuca (que também havia sido campeão da Libertadores em 2013) foi eleito o Melhor Treinador do campeonato, por sua capacidade de montar e gerir o time, garantindo a solidez e a mentalidade vencedora. Hulk (O Craque): O atacante Hulk foi a grande figura da temporada, conquistando a artilharia do Brasileirão com 19 gols e sendo eleito o Melhor Jogador do campeonato (Bola de Ouro). Ele também foi o jogador com mais assistências no Galo na temporada (12, somando todas as competições). Guilherme Arana: Outro nome de destaque foi o lateral-esquerdo Guilherme Arana, que teve uma temporada muito consistente e foi frequentemente citado entre os melhores da posição no país. Outros Nomes: O time contava ainda com jogadores importantes como o meia argentino Nacho Fernández, os volantes Allan e Jair, e os atacantes Keno e Diego Costa (que chegou na metade do torneio), contribuindo para a força do elenco. A Tríplice Coroa Nacional O título do Brasileirão de 2021 fez parte de um ano mágico, no qual o Atlético-MG alcançou a chamada Tríplice Coroa Nacional: Campeonato Mineiro: Conquistado em maio. Campeonato Brasileiro: Conquistado em dezembro. Copa do Brasil: Conquistada também em dezembro, após vencer o Athletico-PR na final. Essa combinação de títulos consolidou 2021 como uma das temporadas mais vitoriosas e inesquecíveis da história do Clube Atlético Mineiro.",
+        "principais_jogadores": "Hulk (Artilheiro da equipe), Jair (volante), Keno (atacante), Everson (goleiro).",
+        "tecnico": "Cuca"
+    },
+    {
+        "id": "copadobrasil",
+        "titulo": "Copa do Brasil 2014",
+        "ano": "2014",
+        "detalhes": "A conquista da Copa do Brasil de 2014 foi histórica por ser a primeira do clube e por ter sido vencida sobre o maior rival, o Cruzeiro, em duas finais emocionantes. No primeiro jogo, o Galo venceu por 2 a 0 no Independência. No jogo de volta, no Mineirão, confirmou o título com uma nova vitória por 1 a 0, com gol de Diego Tardelli. A campanha foi marcada por viradas espetaculares contra Corinthians e Flamengo nas fases anteriores.",
+        "principais_jogadores": "Jô (atacante), Ronaldinho Gaúcho (meia), Léo Silva (zagueiro), Diego Tardelli (atacante).",
+        "tecnico": "Levir Culpi"
+    },
+    {
+        "id": "libertadores2013",
+        "titulo": "Libertadores da América 2013",
+        "ano": "2013",
+        "detalhes": "O Atlético Mineiro fez história ao conquistar sua primeira Copa Libertadores da América em 2013, em uma campanha que ficou marcada pela superação e pelo lema 'Eu acredito!'. A trajetória foi repleta de momentos épicos, como a defesa de pênalti de Victor no último minuto contra o Tijuana, nas quartas de final, que ficou conhecida como 'O Milagre do Horto'. Na semifinal, o time reverteu uma desvantagem de 2 a 0 contra o Newell's Old Boys, vencendo nos pênaltis. Na grande final, após perder o primeiro jogo por 2 a 0 para o Olímpia do Paraguai, o Galo venceu a partida de volta pelo mesmo placar, com gols de Jô e Leonardo Silva no final do jogo, levando a decisão para os pênaltis e sagrando-se campeão.",
+        "principais_jogadores": "Ronaldinho Gaúcho (meia), Jô (atacante), Victor (goleiro), Júnior César (lateral).",
+        "tecnico": "Cuca"
+    },
+    {
+        "id": "brasileirao",
+        "titulo": "Campeonato Brasileiro 1937",
+        "ano": "1937",
+        "detalhes": "O Atlético Mineiro conquistou seu primeiro título do Campeonato Brasileiro em 1937, quando a competição ainda era conhecida como Campeonato Brasileiro de Seleções Estaduais. Naquela época, o torneio reunia os principais clubes do país, e o Galo se destacou ao longo da competição. A equipe mineira apresentou um futebol sólido e eficiente, superando adversários tradicionais e garantindo o título com uma campanha impressionante. A conquista de 1937 marcou o início de uma rica história de sucesso para o Atlético Mineiro no cenário do futebol brasileiro.",
+        "principais_jogadores": "Niginho (atacante), Said (meia), Jairo (zagueiro), Zezé Procópio (volante).",
+        "tecnico": "Martim Francisco"
+    }
+]
